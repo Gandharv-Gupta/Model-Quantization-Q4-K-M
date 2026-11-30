@@ -1,8 +1,6 @@
-# Python Version: 3.11.9
-
 # LLM Quantization & Local Inference
 
-A hands-on implementation of **Large Language Model (LLM) quantization and local inference** using [llama.cpp](https://github.com/ggml-org/llama.cpp).
+**Large Language Model (LLM) quantization and local inference** using [llama.cpp](https://github.com/ggml-org/llama.cpp).
 
 This project demonstrates how to take a pretrained Hugging Face model, convert it into GGUF format, quantize its weights to Q4_K_M, and run inference locally on a CPU-based machine.
 
