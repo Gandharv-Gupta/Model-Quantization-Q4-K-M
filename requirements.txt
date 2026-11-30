@@ -1,0 +1,6 @@
+huggingface_hub
+transformers
+torch
+accelerate
+safetensors
+sentencepiece
